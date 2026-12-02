@@ -1,6 +1,118 @@
 {
-  "generated_at": "2026-12-02T12:40:58",
+  "generated_at": "2026-12-02T14:39:53",
   "items": [
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Bank of England submission to the Treasury Committee Inquiry: - Bank of England",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckR0VmhBcjdKVF9hSUw2cmtBemhsTVpWSjNZaUpJTExsaTVHdF9lR18wLWdWc3g3SF9sSXJ0Q0FYckNPd1QzT05NdU5KNXhlYVdYd0lFU2ZvUXI1WjlvTHFXUkdOblBCZ3lQUzYtb3c1OWpEUjBDR1NBT09oUFBvVGMyXzd2dm5xeHU4S09KdEdPRnptbkE?oc=5",
+      "summary": "Bank of England submission to the Treasury Committee Inquiry: &nbsp;&nbsp; Bank of England",
+      "datetime": "2026-12-02T14:15:34",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "igd",
+      "source_name": "IGD — Institute of Grocery Distribution",
+      "source_cat": "research",
+      "source_pri": "medium",
+      "paywall": false,
+      "title": "UK roundup: latest retailer news and industry opinion - IGD (Institute of Grocery Distribution)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHlDWFNDMXZjUENfRkxWNW1ZZk9fbGJlUmsxTkVreWRJMElpRTFGanNzSzVFeTJlTng1bXJTcTIyWGJXT0w5TlNqdzJLekx0c0ttdFNpbmRnVEhtVU5YRi1GMjdISm50NUppOGM3QmZLNHBxdl9TT0JUMktmNDJTbWY0eG5odVlva190dGVTLWI?oc=5",
+      "summary": "UK roundup: latest retailer news and industry opinion &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
+      "datetime": "2026-12-02T14:09:44",
+      "match_reason": "tag:grocery",
+      "stream": "trade_body",
+      "story_type": "research",
+      "is_noise": false,
+      "retail_sector": "grocery",
+      "tags": [
+        "grocery",
+        "supply chain",
+        "supermarket"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "igd",
+      "source_name": "IGD — Institute of Grocery Distribution",
+      "source_cat": "research",
+      "source_pri": "medium",
+      "paywall": false,
+      "title": "Europe roundup: AI, legislation, and divestment - IGD (Institute of Grocery Distribution)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY01EQ1pRV3FiYWdtZk4zLXhFM1B4akpqTHhLQVJOQkl6ZHNGMHVKZndPZnJmSjU2S3ZmZGJJTHhPejNGeHdqYU45ZWJGT25WQmxQa3IxRFltVnczUmtwc05JMEdNdzF1emtFZXBWQzlOSTZLdG5pZFZsb05lZmkzdDA1b1VrQQ?oc=5",
+      "summary": "Europe roundup: AI, legislation, and divestment &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
+      "datetime": "2026-12-02T13:55:23",
+      "match_reason": "tag:grocery",
+      "stream": "trade_body",
+      "story_type": "research",
+      "is_noise": false,
+      "retail_sector": "grocery",
+      "tags": [
+        "grocery",
+        "supply chain",
+        "supermarket"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Invesco on uncommon truths: ignore the UK at your peril! - IFA Magazine",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlJER1NRY0psSWV3b2ZVUzBHSUFVMkd4MXIzaXBYNUdqSDZEeGJ5ejllbjV5LXdQSXQ3YXBGTDBlU3E3NG1KUGE0WXhSdnNER3FSaXNScTluTEhYVzE2ZnZ5dEtpT1dBMENWOS1OY3drS3NGVVdaUlRmLVlnTnYyTTBzVS1Ndw?oc=5",
+      "summary": "Invesco on uncommon truths: ignore the UK at your peril! &nbsp;&nbsp; IFA Magazine",
+      "datetime": "2026-12-02T13:28:12",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "retail sales",
+        "ONS"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "gov_mhclg",
+      "source_name": "GOV.UK — MHCLG (Housing & Communities)",
+      "source_cat": "policy",
+      "source_pri": "medium",
+      "paywall": false,
+      "title": "Borough approves 900-home town centre masterplan despite affordable housing shortfall - Planning Resource",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ0NtZHpHdFB2RXVseXVpVXdHM2ZUTWJHTU9MR0M2LXBJVVl3djhJbkZUSnk5M2dNcS1UVUdRSXpMYTZrRktSMkluSDFydlNIczZQQXdtTzFNVjlpMGg3SFo4MzhxTTlMclBYTmJUaURZdEJVN2g0Qmtod3NhaDZTVWtPLTVZaGQxVXJ3MkpfSVZyNk5nZlVQU0hkZ09PV1JzQXpPZGhwWUFidXk1TFZ2MjgxakZPTjMtdjF4SldnSGR3SzJsZVhtOV9kbENmVHhMRGc?oc=5",
+      "summary": "Borough approves 900-home town centre masterplan despite affordable housing shortfall &nbsp;&nbsp; Planning Resource",
+      "datetime": "2026-12-02T13:18:23",
+      "match_reason": "tag:planning",
+      "stream": "government",
+      "story_type": "policy",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "planning",
+        "high street",
+        "levelling up",
+        "retail parks"
+      ],
+      "body": null
+    },
     {
       "source_id": "insolvency_service",
       "source_name": "The Insolvency Service",
@@ -209,6 +321,30 @@
       "body": null
     },
     {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Bank of England keeps December rate hike on the table as inflation persists - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU1RETHdHblNOZjk4MzZ5bFVvVGtYUXRJaTZUdHRaWTZmSWthTkxrOHV6YnFTME0yWldNNXdTdk9yWWFZSWJFc1Bqa1pjZ0JMTVlwTmZRLXQ1d2xrcWt5ZjFrd2d1MktHaUlmZzVBbDVDelFSdlZDcndXTTRHUEhFLVdJNkFnOFg5aE5oRXpoVmU2eTA3WDF2cXVWZ2lmQXM0TWwwaHNLbWY3azFWeGc1TXlEclVRd2g3WHRYUDB3?oc=5",
+      "summary": "Bank of England keeps December rate hike on the table as inflation persists &nbsp;&nbsp; Mortgage Professional America",
+      "datetime": "2026-12-02T11:02:34",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
       "source_id": "hse",
       "source_name": "HSE — Health and Safety Executive",
       "source_cat": "regulation",
@@ -273,6 +409,27 @@
         "grocery",
         "supply chain",
         "supermarket"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Last minute dash for Christmas garden centre sales expected - Horticulture Week",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTZFVGM2VG5RVDloLUcxTFNmQTZOU2x1cTA2TGMzTmQ2dFdSbFZjNWU5R2w5VUNsYXEzZTc0Y1FsdFEyWU1BMWw4d05MRlZEdmI4YzNPZTVGZFlWQWtNREcwd3lMbGk3TGViUXNidm5oT2ZWSkV6XzJsTkhVVGpEdVg2bkRhYzQzS0tWakFwc3ZFc1dYOGxaemtvT2N2ZzJZRERERE13?oc=5",
+      "summary": "Last minute dash for Christmas garden centre sales expected &nbsp;&nbsp; Horticulture Week",
+      "datetime": "2026-12-02T10:00:32",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "retail sales",
+        "ONS"
       ],
       "body": null
     },
@@ -365,6 +522,51 @@
       "body": null
     },
     {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Shopify says UK Black Friday sales rose 8% as AI-driven orders surged sixfold - Performance Marketing World",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFpNWWc4U1JFamZZWDltdnpjeFlEUEUyN0g1NlV4Qmhpbi03TFh3eWxlU2xzb0p2Z1JDYU5EQkxvdEpXY29oQnVSd0VWZnZadmZ0aF95ZFpXTVJuQzJ4S1pPTnBwcmhOYjFOVjZSZElMN3J1RE5Fd2IwekVudlRnbjZWTEh2OGkzRkY1dVI1ZlV1SWY4VUsyZUxKdi1mamlYUGkyamstTDJQTTZkLU5nNnFaOHZXU2N3MVNDX3kyM2xXOHFPMVV2VVNQRQ?oc=5",
+      "summary": "Shopify says UK Black Friday sales rose 8% as AI-driven orders surged sixfold &nbsp;&nbsp; Performance Marketing World",
+      "datetime": "2026-12-02T07:58:18",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "retail sales",
+        "ONS"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Why are so many central banks raising interest rates? - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWRCU3ZxdER4S3FzVURDcXFDSG5qcERZMDhrM0FmSjhUNHZ3bUhSU0JDZlVOQ2xQRU9kSjVRWkxmSEtRVU1tRTRpaWZnd3pwU3h4NlVnZTA5SUZSMGdUVmZZQXNNY2dydjV4UWRZT21oZmNhWmZTMlE1a0ptazFfSkdpcVFSemcw?oc=5",
+      "summary": "Why are so many central banks raising interest rates? &nbsp;&nbsp; Vietnam.vn",
+      "datetime": "2026-12-02T01:58:43",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
       "source_id": "caselaw_national_archives",
       "source_name": "The National Archives — Find Case Law",
       "source_cat": "judicial",
@@ -417,6 +619,54 @@
       "source_cat": "macro",
       "source_pri": "high",
       "paywall": false,
+      "title": "Bank of England boss warns second interest rate rise is 'in play' - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeV9VRGNvTHFQVTIzZTAtd2ozZ3RCRE1MUnRoSnc0SHdNblJoQVpaVGdOSERqSmV4ZV9JQjR5emNmWWg4UmR1U3VfWlFCSnBVZ3hiYTVJM01mQk5JSmFRbzlPdEQzdDd3X3hQQklVVV9vaDgxYTBxdnlQRHE3X3k4eEtn?oc=5",
+      "summary": "Bank of England boss warns second interest rate rise is 'in play' &nbsp;&nbsp; AOL.co.uk",
+      "datetime": "2026-12-01T15:50:40",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Bank of England Deputy Governor Breeden: December Rate Hike \"Not a Done Deal,\" Markets Still Price 85% Odds - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wbW9tRWNWS3NCMV9fZERUNlR4RDl1eHFVTnFUcjNVS2lLQWpfMHVfX2cwNWMzUTNYMlZzaVBJclZQNE94elVFTVd3YjhDSFplNGEtVldMdVFsZl9lRVh2UVp5YV96UGM0dGZWZE5XVVFKeU1MblE?oc=5",
+      "summary": "Bank of England Deputy Governor Breeden: December Rate Hike \"Not a Done Deal,\" Markets Still Price 85% Odds &nbsp;&nbsp; BigGo Finance",
+      "datetime": "2026-12-01T15:25:00",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
       "title": "Why the Bank of England should resist a Christmas interest rate rise - The Times",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnM3Nk02M0c2SjdrdUE3ZlBSZXVqdkFRa3FILVpTbGpHUzl4OVZMbkEzbzNVZ0xYNk0zSmlZYzdyTHRkRkJ3a2NWS19QM056T0ZBanlZeE5pdFdiWk56b29RM3pfNFJjV2VuWVhuZTZjNWh0UlE0MXJwN1ZuUUpBZF93dHBfczdrTU9xMy1ZT2VEeFYzeTZ5RWxnSHBvOVNQYlhIb2ZIMjlMMGI1SVBZNUticw?oc=5",
       "summary": "Why the Bank of England should resist a Christmas interest rate rise &nbsp;&nbsp; The Times",
@@ -432,6 +682,75 @@
         "inflation",
         "consumer credit",
         "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3JxOHlLZ3YxWER4UWVndVo0X3AwcGdMVWpWLVlISEY1enFBeUJKaTAwLTZLUEZQLUtiaktqdXdNTnFkZW0xM3dFWjhHWVJIX1VTeHRmWDBrUDhfMG1McUhCWDdVR3JHTnFFZkxQQ1JEQlhqLVZPMnI3SHBxSE1NZFQ2VlRiZ21kb2VsLXI0RXRNX2FFSFRmbEMwM0p4R1dBb1JIUlNxZGNPcFNDdEdINllsZmVfdXREdFFORw?oc=5",
+      "summary": "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter &nbsp;&nbsp; Bloomberg.com",
+      "datetime": "2026-12-01T14:32:44",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "First-time buyer affordability hits tightest level since 2007 – UK Finance - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW16YXBPTmZBYW5MemlrUlVyTFVWR2JyMUJVa3RXY0tMUktXMTRFSFdqWnQwMUoxVVc1QTBCXzYzTmxwV0hhQVNCcG5ibFhWWkV6dXU4NHRPNE1mYlcwNlF5MndGdy16QkVaSC1vWWdyNVp0ZWdVU3pEM0gzZXAtYmphU0Z2S0JkLWpoM29nZ0VwaGRFLXhKWGs2RUh1YWJpYk53MEk1Uk54elp2M2Y3MDAtRXdyY3kyOHQ1X1dQb0hkVU0zMy02bnlZeFk5RFlyS3Vv?oc=5",
+      "summary": "First-time buyer affordability hits tightest level since 2007 – UK Finance &nbsp;&nbsp; Mortgage Professional America",
+      "datetime": "2026-12-01T13:50:29",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Black Friday is Barclays’ busiest day for UK retail transactions in 2026 so far - TheIndustry.fashion",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemRQbnZuSkdrclNVYVBNM2ZCeUhzNmZtR0dmOTItSXpuUV9JRUpYQy1RbnhBMWZ6UmpnNzNqa1VUb21wUVI4SDJRQkE1UklBVkZUQVgzOXg3T0dFNkFfUG1fWUlBeGhBcEFXZUJ0MEdhbHVmWFhaRXc2Znk5Y0FaRzZLbW1MYlpEMkw3ZlZMaDB3WlFfTmhvcklNeEUweDRZRnhSZjZFU0FvNmtpVGlXbw?oc=5",
+      "summary": "Black Friday is Barclays’ busiest day for UK retail transactions in 2026 so far &nbsp;&nbsp; TheIndustry.fashion",
+      "datetime": "2026-12-01T13:12:10",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "fashion",
+      "tags": [
+        "retail sales",
+        "ONS"
       ],
       "body": null
     },
@@ -458,6 +777,51 @@
         "injury"
       ],
       "body": "The Crown Prosecution Service, the Health and Safety Executive, and Thames Valley Police are releasing an update in connection with a partial collapse at Didcot Power Station in 2016.\nThe boiler house at Didcot A Power Station partially collapsed on 23 February 2016 during demolition works.\nFour demolition workers, Ken Cresswell, aged 57, from Rotherham, John Shaw, aged 61, from Rotherham, Michael Collings, aged 53, from Teeside, and Christopher Huxtable, aged 34, from Swansea, died and five others were injured.\nThe Crown Prosecution Service has decided to bring criminal charges in this case. The following postal requisitions were delivered this morning (1/12):\nColeman and Company Limited, trading as Colemans, of Shady Lane, Great Barr, Birmingham, was charged with:\n- Four counts of corporate manslaughter, contrary to section 1(1) of the Corporate Manslaughter and Corporate Homicide Act 2007;\n- One count of failing to discharge a duty under section 2(1) of the Health and Safety at Work etc. act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974;\n- One count of failure to discharge a duty under section 3(1) of the Health and Safety at Work etc. act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974.\nBluebell (Leeds) Ltd, formerly known as Robinson & Birdsell, of Audby House, Audby Lane, Wetherby, was charged with:\n- Four counts of corporate manslaughter, contrary to section 1(1) of the Corporate Manslaughter and Corporate Homicide Act 2007;\n- One count of failing to discharge a duty under section 2(1) of the Health and Safety at Work etc. act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974;\n- One count of Failure to discharge a duty under section 3(1) of the Health and Safety at Work etc. act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974.\nJohn Turner, aged 76, of Mill Race Close, Blackhall Mill, Newcastle, was charged with:\n- Four counts of gross negligence manslaughter contrary to common law;\n- One count of failure to discharge a duty under s.7 of the Health and Safety at Work etc act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974.\nKieran Conaty, aged 57, of Old Birmingham Road, Marlbrook, Bromsgrove, Worcestershire, was charged with:\n- Four counts of gross negligence manslaughter contrary to common law;\n- One count of Failure to discharge a duty under s.7 of the Health and Safety at Work etc act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974.\nJohn Foster, aged 62, of Ullswater Grove, Goole, was charged with:\n- One count of gross negligence manslaughter contrary to common law in relation to the death of Michael Collings;\n- One count of Failure to discharge a duty under s.7 of the Health and Safety at Work etc act 1974, contrary to section 33(1)(a) of the Health and Safety at Work etc. Act 1974.\nMark Coleman, aged 55, of Park View Road, Sutton Coldfield, West Midlands, was charged with:\n- One count of failing to discharge a duty under section 2(1) and 37 of the Health and Safety at Work etc. act 1974, contrary to section 33 (1)(a) of the Health and Safety at Work etc. Act 1974;\n- One count of failing to discharge a duty under section 3(1) and 37(1) of the Health and Safety at Work etc. act 1974, contrary to section 33 (1)(a) of the Health and Safety at Work etc. Act 1974.\nDavid Catchpole, aged 63, of Tollerton Road, Huby, North Yorkshire, was charged with:\n- One count of failing to discharge a duty under section 2(1) and 37 of the Health and Safety at Work etc. act 1974, contrary to section 33 (1)(a) of the Health and Safety at Work etc. Act 1974;\n- One count of failing to discharge a duty under section 3(1) and 37(1) of the Health and Safety at Work etc. act 1974, contrary to section 33 (1)(a) of the Health and Safety at Work etc. Act 1974.\nThe first court hearing in these proceedings will be at Westminster Magistrates’ Court on 25 February 2027.\nThames Valley Police Deputy Chief Constable Ben Snuggs said: “First and foremost, our thoughts remain with the loved ones of Michael, Ken, Christopher and John, the surviving victims, and everyone affected.\n“The impact also on the local communities in Didcot, Rotherham, Teeside, and Swansea cannot be underestimated. The force and partners will continue to support the public in any way we can.\n“This investigation has been one of the largest and most complex in the history of Thames Valley Police and the Health and Safety Executive, and after an unprecedented amount of work, the Crown Prosecution Service has authorised charges in this case, which will now go to court.”\nSarah Jardine, Director in HSE’s Investigations Division, said: “This has been a challenging and technically complex investigation, which has involved carefully examining all of the available evidence from the site, and relying on specialist expertise to determine the precise circumstances surrounding the collapse.\n“We have worked closely with Thames Valley Police throughout the investigation, and will continue to support ongoing criminal proceedings, which must now take their course.\n“Our thoughts are with the friends and families of the four men whose lives were lost, the surviving victims, and all those affected.”\nFrank Ferguson, Head of the CPS Special Crime and Counter Terrorism Division, said: “This has been a highly complex and extensive investigation, involving the examination of a significant volume of evidence over a number of years.\n“The time taken reflects the scale of the investigation and the need to ensure that all available material was thoroughly assessed.\n“CPS prosecutors have worked closely with Thames Valley Police and the Health and Safety Executive throughout, providing legal advice and independently assessing the evidence gathered during the investigation.\n“Our role is to determine whether there is sufficient evidence to provide a realistic prospect of conviction and whether a prosecution is in the public interest. Following a thorough review, we have concluded that this test has been met and criminal proceedings should now be brought.\n“We remind all concerned that criminal proceedings against these defendants are active and that they have the right to a fair trial.\n“It is vital that there should be no reporting, commentary or sharing of information online which could in any way prejudice these proceedings.”\nThe victims’ families have asked for their privacy to be respected."
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "House prices flatline as rising rates cancel affordability gains – Nationwide - Mortgage Professional America",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcDhFZ2h6WjBCR2tvS3hMV1NaRFJkanJsSEZaeEpKWXhScllCTEFWek1xYmtnXzlxbUFtS3N1aGRkOVNBSTNWQnRqcHEydW1ITlRhVkxQU0RPLVc5b1pRbVc3dnAzYXRsUVRJcUQtcl92YnVsVGxPbXczejEwNGdqR1Bod3VsUS1nN3dBb1NRYzB5MVB3emx5c3lQb0NNcUtYRTBBazhRZFN2WHRsT2VxT0pOemRFckotelNWS1hXcWZ1TmZzQ3pTNEtIdDNtRWVY?oc=5",
+      "summary": "House prices flatline as rising rates cancel affordability gains – Nationwide &nbsp;&nbsp; Mortgage Professional America",
+      "datetime": "2026-12-01T10:42:25",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Black Friday 2026: record online spend as UK shoppers stay away from the high street - Real Business",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82NDVpS2NtcDFnN0hrWUtjZ3ZlRVl1X0JVWXZDWUw3QkcxVXVRZlh4a09JWUJuZFFLMXBlUk5hdWszTUpVUWxEeWNjOUNuUkRiY0xLU1ZhOGl0TzZURWQ2Q2dEcDNheWI0SjFOM3U3UQ?oc=5",
+      "summary": "Black Friday 2026: record online spend as UK shoppers stay away from the high street &nbsp;&nbsp; Real Business",
+      "datetime": "2026-12-01T10:15:10",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "property",
+      "tags": [
+        "retail sales",
+        "ONS"
+      ],
+      "body": null
     },
     {
       "source_id": "brc_reports",
@@ -614,6 +978,48 @@
         "release"
       ],
       "body": "Release\nCapital stocks and fixed capital consumption, UK: 2026\n              Released:\n              1 December 2026 9:30am\n            \n              Next release:\n              To be announced\n            \nSummary\nAnnual estimates of the value and types of non-financial assets used in the production of goods or services within the UK economy and their loss in value over time.\nPublications\nData\nMethodology\nContact details\nAbout the data\nAccredited Official Statistics\nThese are accredited official statistics. They have been independently reviewed by the Office for Statistics Regulation (OSR) and found to comply with the standards of trustworthiness, quality and value in the Code of Practice for Statistics. This broadly means that the statistics:\n- meet user needs\n- are presented clearly and accessibly\n- are produced using appropriate data and sound methods\n- are managed impartially and objectively in the public interest"
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "UK retail 2026: A year of mounting pressures - Retail Insight Network",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVMNDJ2NGxOMU9NR2kzSld0cXNLTWtTcmR3VW4zRDZfVzJfSmFaNkhTMVBYX0hwTC0yUGxVblZVeEM2c2tyRy1STmFYc0JNZG1EbjhYUDZfczZxYVg1M1dEZ2YzNkFNSDVyM21sN1FVNXNPT04xeWxFTXBKWWNoZTdId205bk1HNERnTzBkZEJ6RW83RmJZ?oc=5",
+      "summary": "UK retail 2026: A year of mounting pressures &nbsp;&nbsp; Retail Insight Network",
+      "datetime": "2026-12-01T09:04:11",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "retail sales",
+        "ONS"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "ons_retail",
+      "source_name": "ONS — Retail Sales",
+      "source_cat": "statistics",
+      "source_pri": "high",
+      "paywall": false,
+      "title": "Swiss Retail Sales Show Clear Growth in October - blue News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWpNSTBpdmVvTGthZTdrR3ZEMTJkNzB0OVpnYXNpTWlKYTRvbERWRnkzUVVycmQ2X0dOVWpIX1g5c09aMXItcVNqOElvYk9FSXNTdW1kalpiQXd5dU53dHRzSmpJdjZNN09ZR3dPNC1aN2MyeWZDYzZUSmk1RHlOQlpkd0ZEa0JYYlBtWUl2QXFmaVU?oc=5",
+      "summary": "Swiss Retail Sales Show Clear Growth in October &nbsp;&nbsp; blue News",
+      "datetime": "2026-12-01T08:50:42",
+      "match_reason": "priority:high (ons_retail)",
+      "stream": "government",
+      "story_type": "statistics",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "retail sales",
+        "ONS"
+      ],
+      "body": null
     },
     {
       "source_id": "igd",
@@ -1492,6 +1898,30 @@
       "source_cat": "macro",
       "source_pri": "high",
       "paywall": false,
+      "title": "Homeowners poised for Christmas mortgage pain as interest rates could rise again - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOG5UaUVWSVMtZHBmRFViQ2xhbmFVWTVCRjlGY2JrT2tTekhuLXU3UGNzd29iYlU2NGI3S1gwSUF0WnZvUUVhOWdhRXBnNjhPVF8wRzRHel9FTDM0SUhwaXRWMFNjUUluOTA2TWdLc3B6dXRnZlhIVG4yZDcwS1ZsNDJIc09Eb2o3dHdvRlhJVUp6RUFPVE9laHdXZmRCTWI4by1nV3JQVmhMRGVfcXpSUA?oc=5",
+      "summary": "Homeowners poised for Christmas mortgage pain as interest rates could rise again &nbsp;&nbsp; The Independent",
+      "datetime": "2026-11-27T09:06:00",
+      "match_reason": "priority:high (bank_of_england)",
+      "stream": "government",
+      "story_type": "macro",
+      "is_noise": false,
+      "retail_sector": "macro",
+      "tags": [
+        "interest rates",
+        "MPC",
+        "inflation",
+        "consumer credit",
+        "mortgage"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "bank_of_england",
+      "source_name": "Bank of England",
+      "source_cat": "macro",
+      "source_pri": "high",
+      "paywall": false,
       "title": "Bank of England to defy market pricing and stick with gradual tightening - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQZXJ5N3RRa3hKLThzQ0VLWUZHVXc3ZzBpS1hqTHBJYkRYSF9oYlhVbG1QV1dhN1VUNFhiYkxiWU1wb2JxYXJoWXF3MnBlUGNzQmpPMDgzcWZ1cXBNQjNONmRVRXlrc2ZFWWFvekduVk0?oc=5",
       "summary": "Bank of England to defy market pricing and stick with gradual tightening &nbsp;&nbsp; Financial Times",
@@ -2344,6 +2774,28 @@
       "title": "Global channel forecasts 2026 – 2031 - IGD (Institute of Grocery Distribution)",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmxjT19ZOWVRNXpjWTRkajhWMU1vdEcxSGFxRGk0c214emN6bjdxYm5aM2I1dEhZQXJXWXhvc25iNGNGR2dpc0QxSWVlOVk0ZkJLWTNkMDk4UzZISGQ5d24wMjJseUJLeHo4VFRwOTYzTjIzQVBHdkl1VVVzc3VqZkM0VGpINW1ZOUxxSlE0LVVCQzd1aVcwR3R6bENkTFB6QjB5X19BMzlzamFvaWR4NG1kdWFxaEREaTc0eW14eGl3MXlYby1ZNUw2WjI?oc=5",
       "summary": "Global channel forecasts 2026 – 2031 &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
+      "datetime": "2026-11-26T07:52:33",
+      "match_reason": "tag:grocery",
+      "stream": "trade_body",
+      "story_type": "research",
+      "is_noise": false,
+      "retail_sector": "grocery",
+      "tags": [
+        "grocery",
+        "supply chain",
+        "supermarket"
+      ],
+      "body": null
+    },
+    {
+      "source_id": "igd",
+      "source_name": "IGD — Institute of Grocery Distribution",
+      "source_cat": "research",
+      "source_pri": "medium",
+      "paywall": false,
+      "title": "North America channel forecasts 2026 - 2031 - IGD (Institute of Grocery Distribution)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTNHc0lFUkVCNTB5NWZNdVNKbkg2UzlNNlZVdjZ2bWpEb01KdUtqblQtZ3RIUUNSLWZFZm92cHEwOFVxQW5SUWRQaHZNcXNzMXZvUlhnenU1Rk96cnlBSjFBcEdJc3V4aUZyS1ZHWUl2alFxNHotYmFGcnJ3ZEthSDNkOHV6V3pRV2duQm9ZZEJLbmxGbzdna3VKa2lWbHJvUzZ1d2twSDdwVnd2RzBwWU9SUE1tSWtoQnU1em9kTFJvNEd4dWE0bDJnc1cwVWV2Y2FOS0V3?oc=5",
+      "summary": "North America channel forecasts 2026 - 2031 &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
       "datetime": "2026-11-26T07:52:33",
       "match_reason": "tag:grocery",
       "stream": "trade_body",
@@ -13642,187 +14094,6 @@
         "inflation",
         "consumer credit",
         "mortgage"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "igd",
-      "source_name": "IGD — Institute of Grocery Distribution",
-      "source_cat": "research",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Europe roundup: retail loyalty, tech and transformation - IGD (Institute of Grocery Distribution)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMzk2dTRsWkNUVWZYT0FqSjlPck94Y0Fmd1ljTmRTUFhjODhhRUpLc3p4T1Q0b3NIVTRuTEVnMVlKclF5VGhsY201UDFFZURfdWt1MHpyMklXNzl4M2JRWXJCQV9wMDF5QWdQa2RrYWdEUzNOU2UtZnF5RGJjVlplRUVjWVNXel85MnFVNllBWGlOQQ?oc=5",
-      "summary": "Europe roundup: retail loyalty, tech and transformation &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
-      "datetime": "2026-11-18T14:31:23",
-      "match_reason": "tag:grocery",
-      "stream": "trade_body",
-      "story_type": "research",
-      "is_noise": false,
-      "retail_sector": "grocery",
-      "tags": [
-        "grocery",
-        "supply chain",
-        "supermarket"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "igd",
-      "source_name": "IGD — Institute of Grocery Distribution",
-      "source_cat": "research",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Europe roundup: retail loyalty, tech and transformation - IGD (Institute of Grocery Distribution)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmpzZ2hzTTJzaHdQYjdVT2xaWWd2RlE0OVNiLWZrRnNLRVZYS3BXcmtIZml0aGhIVXlWQVd3QV9SamFXRG1Mck5lcTNjNy1scF9PNnNOMlhqUmIyQUgtclBERUt1Q0dOVmNtRkt6NUY0dERsM3B3TXNOSEY1U3BlOTJIWXpWdGNHRWZyY0FjQjc5ZkhVWmsxaGlrcFktM0VNNmVOYlF3U1M4Wmc2WGhoeWVpVDhrTVlDOGl4anpTSnVfTzh2Wldjb0ROaGJHdjh4dkVNZQ?oc=5",
-      "summary": "Europe roundup: retail loyalty, tech and transformation &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
-      "datetime": "2026-11-18T14:31:23",
-      "match_reason": "tag:grocery",
-      "stream": "trade_body",
-      "story_type": "research",
-      "is_noise": false,
-      "retail_sector": "grocery",
-      "tags": [
-        "grocery",
-        "supply chain",
-        "supermarket"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "bank_of_england",
-      "source_name": "Bank of England",
-      "source_cat": "macro",
-      "source_pri": "high",
-      "paywall": false,
-      "title": "Bank of England signals further interest rate rises - Share Talk",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEN3NXFzWlBUUC0yWUZNWTItT01HQTRzakhxRGtoV2xJZHlaaFBKRU1NUWtGRU92UWZpNk9FMm10ZjFWMHNQRUZ4cG9GM0ZtTWpYb3BIMUV1LUR0OFA0QUg0d2pFNWJNVlMwZ05lNEpMYUFOTVVJcnBXVDZpbktBRUJ5eTIwZw?oc=5",
-      "summary": "Bank of England signals further interest rate rises &nbsp;&nbsp; Share Talk",
-      "datetime": "2026-11-18T14:19:48",
-      "match_reason": "priority:high (bank_of_england)",
-      "stream": "government",
-      "story_type": "macro",
-      "is_noise": false,
-      "retail_sector": "macro",
-      "tags": [
-        "interest rates",
-        "MPC",
-        "inflation",
-        "consumer credit",
-        "mortgage"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "igd",
-      "source_name": "IGD — Institute of Grocery Distribution",
-      "source_cat": "research",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Rethinking the role of Europe’s service counters - IGD (Institute of Grocery Distribution)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHNiaGdUUF9PUkE0WDhDUzZnWEgyc2MzNUR5MXlObVVOR0RleGRiQWNkc3dfMGtZWDg2NDZicVRDWU5ZUDZuSFhsbHh2SDRnUGFkeTFXajBSdmFHQWg1ZlpOa2RoWnNqMGppVEFCMmh4NWE3RnIyR3VMVzlSWlRWcTBIZ05EOEI5M2c?oc=5",
-      "summary": "Rethinking the role of Europe’s service counters &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
-      "datetime": "2026-11-18T14:04:28",
-      "match_reason": "tag:grocery",
-      "stream": "trade_body",
-      "story_type": "research",
-      "is_noise": false,
-      "retail_sector": "grocery",
-      "tags": [
-        "grocery",
-        "supply chain",
-        "supermarket"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "employment_tribunal_retail",
-      "source_name": "Employment tribunal cases — retail",
-      "source_cat": "judicial",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Dismissed Rockstar Games staff ‘flouted’ company rules, tribunal told - Surrey Comet",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcmZDN0tNTktobVNLa25Tenp4bUhOcUhtWUdNZHRObWJkSFFEMEFtV010WVhGOVl5ME05T0htUGd4V3dDc2VqQUlEWE9uekJjTk1PaWxkdXlGVHNlQlNmX0lIZTQ1QXAycWpDZWRDOS1aSy1BZ0hzbU00alotT0lBTGs4ZExfaXFjaXhwbFVJUmlEMHF1RXJSTVNrdDNnUGxXUmhPclBLSkNUeDk5V2Zvb3FBTDhEUDJMeDZ1Tw?oc=5",
-      "summary": "Dismissed Rockstar Games staff ‘flouted’ company rules, tribunal told &nbsp;&nbsp; Surrey Comet",
-      "datetime": "2026-11-18T13:42:16",
-      "match_reason": "tag:tribunal",
-      "stream": "government",
-      "story_type": "judicial",
-      "is_noise": false,
-      "retail_sector": "macro",
-      "tags": [
-        "discrimination",
-        "pay equality",
-        "unfair dismissal",
-        "tribunal"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "bank_of_england",
-      "source_name": "Bank of England",
-      "source_cat": "macro",
-      "source_pri": "high",
-      "paywall": false,
-      "title": "Inflation Ticks Higher As High Oil Prices Haunt Fuel Pumps And Industry Costs - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0MzajdJR2gtVHVCaFAyb2dGOXdzdUNvVktybUU3alIxVHJPTXRpN1AxczBUNWlEM1g5ajlQWEozVXlnOWxpbFJLam1CeFhvZ0taVXJMemRiLXU1WW5uZnBORVkwa3lwa21ZYmFwUE9LSk9PVTQ2UkQ3QXFWT09ubjNJQXp3cjMzMDNYaQ?oc=5",
-      "summary": "Inflation Ticks Higher As High Oil Prices Haunt Fuel Pumps And Industry Costs &nbsp;&nbsp; Forbes",
-      "datetime": "2026-11-18T13:40:00",
-      "match_reason": "priority:high (bank_of_england)",
-      "stream": "government",
-      "story_type": "macro",
-      "is_noise": false,
-      "retail_sector": "macro",
-      "tags": [
-        "interest rates",
-        "MPC",
-        "inflation",
-        "consumer credit",
-        "mortgage"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "igd",
-      "source_name": "IGD — Institute of Grocery Distribution",
-      "source_cat": "research",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Five ways Asian retailers are winning Gen Z - IGD (Institute of Grocery Distribution)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNW5IamhLc3BYTEVXYm1iX3ZJRlVpZzNYeVBhZnZKeTZtbkM3U2x0bklhWVhpYnZsOUVMWElwMk5IT0JOZEFub0VaZ2JxOXcyTHNMV0ZBQVFucDY3NHZZd1dXb3lGLWpzcGhOX2d3U1dqVUk1SlpveXpNd1FjTko2d0ZwLWk?oc=5",
-      "summary": "Five ways Asian retailers are winning Gen Z &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
-      "datetime": "2026-11-18T13:16:55",
-      "match_reason": "tag:grocery",
-      "stream": "trade_body",
-      "story_type": "research",
-      "is_noise": false,
-      "retail_sector": "grocery",
-      "tags": [
-        "grocery",
-        "supply chain",
-        "supermarket"
-      ],
-      "body": null
-    },
-    {
-      "source_id": "igd",
-      "source_name": "IGD — Institute of Grocery Distribution",
-      "source_cat": "research",
-      "source_pri": "medium",
-      "paywall": false,
-      "title": "Five ways Asian retailers are winning Gen Z - IGD (Institute of Grocery Distribution)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaTdjUHJFNTdVZnpWby1fcmdYeGZXaWhadjgtQTNxU2JVZUxaQ252aXNJNWNUYnRjR0I0aXVTUVM2dTZwSnpWdGNUSE5rV01kaTlpMExHYTVscHNQOTAxTjJGLUphQkZJODBxNUtVZl8yV3BLXzFYdjVWUEk0SDh5dzNzbzRoTzBtUlVSUDZPRENSb21tN1JyR3R2TjFYVzBZN0VBZlRKeG94NzFCY3RmX0c1ak11N1lJek10V1YySTNfYjJf?oc=5",
-      "summary": "Five ways Asian retailers are winning Gen Z &nbsp;&nbsp; IGD (Institute of Grocery Distribution)",
-      "datetime": "2026-11-18T13:16:55",
-      "match_reason": "tag:grocery",
-      "stream": "trade_body",
-      "story_type": "research",
-      "is_noise": false,
-      "retail_sector": "grocery",
-      "tags": [
-        "grocery",
-        "supply chain",
-        "supermarket"
       ],
       "body": null
     }
