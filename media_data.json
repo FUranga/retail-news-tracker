@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:38:05",
+  "generated_at": "2026-12-12T07:41:46",
   "items": [
     {
       "source_id": "independent",
@@ -95,6 +95,25 @@
       "body": "Government snubs Poundland funding hopes\nThe government has ruled out a rescue funding package for Poundland as the collapsed retailer edges towards a break-up which could cost thousands of jobs, City AM has learned.\nLabour has faced calls to secure Poundland’s future from figures including business select committee chair, Liam Byrne, and former West Midlands mayor, Andy Street. Other people close to Poundland have suggested the government could employ powers similar to those used to save Jaguar Land Rover last year.\nBut City AM understands the government has ruled out a tax-payer funded bailout for the company.\nGordon Brothers, the investment firm which owned Poundland before it entered administration, had been considering a number of solvent takeover offers but these bidders had struggled to cover a £22.5m loan it had been demanding was repaid upfront.\nEarlier on Friday, City AM revealed that the state-owned British Business Bank will not answer calls for it to provide lending for a rescue bid for Poundland because such a move would be outside of its remit.\nByrne, chair of Parliament’s business select committee, had said earlier this week the government-owned lender “should be offering to step in to make sure that a solution is possible” for the retailer to be kept as a whole.\nSources close to the matter had suggested the Treasury could help fund a takeover by backing some of private sector bidders.\nIn September last year, the government backed a £1.5bn commercial bank loan to help prevent the collapse of carmaker Jaguar Land Rover following a cyber-attack.\nPoundland nears break-up\nPoundland’s administrators are facing a long working weekend as they weigh up whether to break up the collapsed retailer or flog it to an individual buyer.\nAlix Partners, who are running the retailer’s administration process, had given interested parties until the end of Friday to submit their bids for the whole company or just parts of it.\nThe administrators are set to work through the weekend to establish whether Poundland can be kept together as a whole company or whether it should be split apart, City AM understands.\nAlix Partners will land on the proposal which will offer the best value for Poundland’s creditors, which means a break-up of the retailer is a significant possibility. The retailer’s senior secured creditor is Gordon Brothers, the investment firm which owned it when it collapsed last month.\nXyra Group and Zachert Private Equity, which had been vying to buy Poundland solvently before its administration, have both dropped their interest in the company in recent weeks.\nIf Alix Partners opts not to move forward with a deal to rescue the retailer, it will accelerate talks with a large number of high street companies which have expressed an interest in snapping up some of Poundland’s stores. These include Tesco, Lidl, Iceland, The Range and B&M.\nPoundstretcher, Poundland’s US-owned rival, is also in a live sale process. Fortress Investment Group gave bidders until the end of Friday to submit their indicative offers for the discount retailer.\nWhile Poundland employs about 11,000 people across nearly 600 stores, Poundstretcher operates about 300 shops in the UK and has around 3,000 workers on its books.",
       "cluster_id": null,
       "cluster_size": 1
+    },
+    {
+      "source_id": "independent",
+      "source_name": "The Independent",
+      "source_cat": "general",
+      "paywall": false,
+      "title": "Morrisons expands one-hour delivery service to more than 440 stores - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakNHYzBhdDNYbHoteUtBNmhKMGtLbGZmQmJVS1VFSzhXRnhFa1p0R1J5eGZOTkRYa0tHaDV3WU9sdDEyZW1ZRF9aX25TSnFjV01JVVNQUlFfRHF4OWpxREdDZUhUYWlYZUhQcEpiSDBBb0NUZzFLbjkxQ1ROWnpidUN4VmctTDBPS2dZNG1kc2xJSHpNOHlsUzVaNlp4V0dyZzVtcE5IbU5GZw?oc=5",
+      "summary": "Morrisons expands one-hour delivery service to more than 440 stores &nbsp;&nbsp; The Independent",
+      "datetime": "2026-12-11T16:27:00",
+      "match_reason": "retailer:morrisons",
+      "stream": "news",
+      "story_type": null,
+      "is_noise": false,
+      "retail_sector": "grocery",
+      "tech_signal": false,
+      "body": null,
+      "cluster_id": "0b8043b7956ae499",
+      "cluster_size": 2
     },
     {
       "source_id": "drapers",
@@ -1393,6 +1412,25 @@
       "source_name": "Drapers",
       "source_cat": "trade",
       "paywall": true,
+      "title": "Drapers’ independents’ Christmas windows competition – only six more sleeps to enter!",
+      "url": "https://www.drapersonline.com/news/drapers-christmas-windows-competition-2026-entries-so-far",
+      "summary": "Drapers Drapers&#8217; independents&#8217; Christmas windows competition – only six more sleeps to enter! Time is running out to enter Drapers’ annual Christmas windows competition for independent fashion retailers across the UK and Ireland. We know it will be a busy weekend for you, but please do try to get yours in for a chance to be featured in the next edition of Drapers magazine. We can't wait to see them and share them with our readers! The post Drapers&#8217; independents&#8217; Christmas windows competition – only six more sleeps to enter! appeared first on Drapers .",
+      "datetime": "2026-12-10T16:15:46",
+      "match_reason": "retailer:next (context)",
+      "stream": "news",
+      "story_type": null,
+      "is_noise": false,
+      "retail_sector": "fashion",
+      "tech_signal": false,
+      "body": null,
+      "cluster_id": null,
+      "cluster_size": 1
+    },
+    {
+      "source_id": "drapers",
+      "source_name": "Drapers",
+      "source_cat": "trade",
+      "paywall": true,
       "title": "First look: Positive Retail readies London flagship",
       "url": "https://www.drapersonline.com/news/first-look-positive-retail-readies-london-flagship",
       "summary": "Drapers First look: Positive Retail readies London flagship Premium and designer resale business Positive Retail is opening a flagship in London’s King's Cross on 12 December. Drapers got a sneak peek at the new store. The post First look: Positive Retail readies London flagship appeared first on Drapers .",
@@ -2316,8 +2354,8 @@
       "retail_sector": "grocery",
       "tech_signal": false,
       "body": "Morrisons takes one-hour grocery delivery to more than 440 stores\nMorrisons now offers rapid grocery delivery from more than 440 supermarkets, up from 158 at launch, as a trial of AI dispatch software cut the longest delays by more than half at participating stores.\nIt launched Morrisons Now in October 2025 with a target of 420 shops by the end of that month. Customers order through the Morrisons website or Groceries app, and supermarket staff pick the items, including fresh food from its Market Street counters. Delivery partners collect the shopping for delivery within the hour.\nShoppers can now order up to 70 items, more than double the original limit of 30. The minimum spend is £15 and delivery typically costs £2.99, although the charge varies by location and delivery partner.\nTechnology partner Nash assigns each order to a delivery firm based on which partners are available, the supermarket it is leaving from and how far it needs to travel. At a group of pilot stores, the software also uses the results of previous deliveries to predict which partner is most likely to reach a particular address on time. If that partner cancels, Nash sends the job to another.\nMorrisons and Nash said the pilot shops matched the on-time delivery rates of the best-performing stores on Morrisons Now. Alongside the reduction in the longest delays, the number of orders that had to be reassigned fell by more than 75 per cent. Neither company disclosed how many stores took part in the trial or what share of orders arrived within the hour.\nAcross the wider service, the companies said Morrisons Now’s Net Promoter Score, which measures how likely customers are to recommend it, had risen by double digits since launch. The supermarket’s online team reviews customer feedback each week alongside delivery data to identify problems, including on longer journeys.\nThe announcement builds on Morrisons’ shift towards picking more online orders in supermarkets. In 2024, it set out plans to move orders away from Ocado’s Erith fulfilment centre and handle more through its own shops and the Dordon warehouse in the Midlands.\nChief executive Rami Baitiéh said one advantage of picking in store was that online shoppers could buy from the same Market Street counters as customers on the shop floor.\nMorrisons Now also gives it a direct route to customers who already buy its groceries through delivery apps. Morrisons previously extended its Deliveroo partnership to 500 Morrisons Daily shops and added More Card points to Deliveroo orders. Shoppers using Morrisons Now can build a basket from favourites saved in their existing grocery account and track the order from the supermarket to their door.\nSign up here to get the latest grocery and food news each morning",
-      "cluster_id": null,
-      "cluster_size": 1
+      "cluster_id": "0b8043b7956ae499",
+      "cluster_size": 2
     },
     {
       "source_id": "retail_gazette",
