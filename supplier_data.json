@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-18T13:07:30",
+  "generated_at": "2026-12-18T16:09:22",
   "items": [
+    {
+      "source_id": "deliveroo_business",
+      "source_name": "Deliveroo for Business",
+      "companyname": "Deliveroo for Business",
+      "retail_sector": "pureplay",
+      "supply_category": "tech",
+      "listed": "FTSE250 (via Deliveroo)",
+      "tier": 2,
+      "paywall": false,
+      "title": "East of England Co-op partners with Deliveroo to grow express delivery across 35 stores - Co-operative News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnFFYUVGRkpUbmpQcTA2cWFxYng5T1pQeEdybVFIT2RRdGdtTkQ4UThMenVGUEowTnE1alRkamFXdm1GRVM3Z1RqVjVQVWxKUUFrYmYxNWllVWJZbFgxcUFpX3dZVzdNUkNERDZDOVRzRHhVenVPaFZ3cUJCeWpIQmlqNzh6R2RwTWV4WlI4OFFKM1VqUURjYmRUNGNENTEtVjNSeUpaQUdOeUw4dEEzWXE2cw?oc=5",
+      "summary": "East of England Co-op partners with Deliveroo to grow express delivery across 35 stores &nbsp;&nbsp; Co-operative News",
+      "datetime": "2026-12-18T15:48:30",
+      "tech_signal": false,
+      "stream": "supplier",
+      "story_type": null,
+      "is_noise": false,
+      "match_reason": "supplier:Deliveroo for Business",
+      "body": null
+    },
     {
       "source_id": "zebra_technologies",
       "source_name": "Zebra Technologies",
@@ -59,6 +79,26 @@
       "story_type": null,
       "is_noise": false,
       "match_reason": "supplier:Zebra Technologies",
+      "body": null
+    },
+    {
+      "source_id": "bakkavor",
+      "source_name": "Bakkavor",
+      "companyname": "Bakkavor",
+      "retail_sector": "grocery",
+      "supply_category": "fresh_food",
+      "listed": "FTSE250",
+      "tier": 2,
+      "paywall": false,
+      "title": "Greencore (LSE:GNC) Builds On Full-Year Results And Bakkavor Progress - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNm1XcnJ0R25QZExsWmV5V3BfUW0yNmFMNUJkTERSYXduZlZoY2V4RnRqU2FvUE9wbmRCWUlraHdzcFctSlBNaV91OWRMR0QtYU5MSXR1cFhmWUdkTmRBdE43ajU1U2k2R2ZjSDZZM3YyLW9ydXIzTm9iZWdjUDJsWXh5SHo4V0lNaXFuNVprQ1Qzak1yRy1HdDBVVFRVR0JEbElrZXRqdElOZU1p?oc=5",
+      "summary": "Greencore (LSE:GNC) Builds On Full-Year Results And Bakkavor Progress &nbsp;&nbsp; Kalkine Media",
+      "datetime": "2026-12-17T14:16:00",
+      "tech_signal": false,
+      "stream": "supplier",
+      "story_type": null,
+      "is_noise": false,
+      "match_reason": "supplier:Bakkavor",
       "body": null
     },
     {
@@ -162,6 +202,26 @@
       "body": null
     },
     {
+      "source_id": "manhattan_associates",
+      "source_name": "Manhattan Associates",
+      "companyname": "Manhattan Associates",
+      "retail_sector": "pureplay",
+      "supply_category": "tech",
+      "listed": "NASDAQ",
+      "tier": 1,
+      "paywall": false,
+      "title": "Manhattan Associates (NasdaqGS:MANH) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUk9DdU9kYnh6SzJPaUxST0pEQUp5NV9BdzNuczJJbGxuZVFOZl91dkY4VXNBcHpic2NtNXFSUDJLcHJoZ2tUankwaTd2bEFuMTl5eEJzNEpMbkdVRUVyQXhXWWM1WUd4MVBuR3RpdHdlTC00NnlUZjhoS2dUSFl5eUIwbHRqZk0?oc=5",
+      "summary": "Manhattan Associates (NasdaqGS:MANH) Stock Forecast & Analyst Predictions &nbsp;&nbsp; Simply Wall St",
+      "datetime": "2026-12-15T08:00:00",
+      "tech_signal": false,
+      "stream": "supplier",
+      "story_type": null,
+      "is_noise": false,
+      "match_reason": "supplier:Manhattan Associates",
+      "body": null
+    },
+    {
       "source_id": "costco_uk",
       "source_name": "Costco UK",
       "companyname": "Costco UK",
@@ -262,6 +322,26 @@
       "body": null
     },
     {
+      "source_id": "adyen",
+      "source_name": "Adyen",
+      "companyname": "Adyen",
+      "retail_sector": "pureplay",
+      "supply_category": "tech",
+      "listed": "Euronext",
+      "tier": 1,
+      "paywall": false,
+      "title": "Adyen (ENXTAM:ADYEN) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmVOd1VQYUNKVnQ0dm9jU1hVcFBKaUJQNk83bXBKNzdKcFlWX1diRW9RbFVFMkhQTEhQZUtlN1I1STlMYTdlY1hOVUFlZlRrRzM4ai1SR0ZwU3VRMThPbGNtUjNfZkJQMTM5UVpSOE9rYVhQRno0YXdWeWR6amRLSTBGR1dTdUhCMlgtTQ?oc=5",
+      "summary": "Adyen (ENXTAM:ADYEN) Stock Forecast & Analyst Predictions &nbsp;&nbsp; Simply Wall St",
+      "datetime": "2026-12-14T08:00:00",
+      "tech_signal": false,
+      "stream": "supplier",
+      "story_type": null,
+      "is_noise": false,
+      "match_reason": "supplier:Adyen",
+      "body": null
+    },
+    {
       "source_id": "costco_uk",
       "source_name": "Costco UK",
       "companyname": "Costco UK",
@@ -319,26 +399,6 @@
       "story_type": null,
       "is_noise": false,
       "match_reason": "supplier:Costco UK",
-      "body": null
-    },
-    {
-      "source_id": "blue_yonder",
-      "source_name": "Blue Yonder",
-      "companyname": "Blue Yonder",
-      "retail_sector": "pureplay",
-      "supply_category": "tech",
-      "listed": "private",
-      "tier": 1,
-      "paywall": false,
-      "title": "Opinion: Tracing the Health Risks in Food Supply Chains - EME Outlook Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTYxMG95b2Yxb0RfNDd6Nk9uWFNSVlpPSWNTS291YjB6ZS1wMXBGUDhtOWM0dUl2OGIxRDc0QUJRZE5EeWZCRmRxcDZFOU9QM0xqMXJJMGFiOUctRzZiMzJPOVBqMjl4d0g0ekNJdUZaNDRSemR1Y00xNGNsWTRsQjF3U2E1RnNuWm1BTjJZWHk3TnNzYU5mZUNyTmhtZUx6SUNTaA?oc=5",
-      "summary": "Opinion: Tracing the Health Risks in Food Supply Chains &nbsp;&nbsp; EME Outlook Magazine",
-      "datetime": "2026-12-11T15:54:59",
-      "tech_signal": false,
-      "stream": "supplier",
-      "story_type": null,
-      "is_noise": false,
-      "match_reason": "supplier:Blue Yonder",
       "body": null
     }
   ]
