@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:16:27",
+  "generated_at": "2026-12-24T14:26:13",
   "items": [
     {
       "source_id": "city_am",
@@ -17,6 +17,25 @@
       "retail_sector": "grocery",
       "tech_signal": false,
       "body": "Poundland bidder Xyra joins race for Poundstretcher\nFormer Poundland suitor Xyra Group has entered the race to buy Poundstretcher, City AM can reveal, as its US owner eyes a rush sale of the discount retailer.\nXyra, a little-known investment firm, has submitted a bid to buy the entirety of Poundstretcher from current owners Fortress Investment Group after narrowly missing out on taking control of Poundland, according to sources familiar with the matter.\nThe auction of Poundstretcher will test the appetite for investment in the UK’s struggling high streets, after Poundland narrowly avoided collapse this month following a drawn-out sale process.\nXyra Group’s bid for Poundstretcher comes after it missed out on acquiring its rival, Poundland. Xyra had been described as a frontrunner to buy the discounter but dropped its interest shortly after the firm fell into administration.\nFortress has appointed Teneo as advisors to the sale of Poundstretcher, which is being run by the retailer’s board. They hope to complete a takeover on or before 4 January, sources said.\nA source close to the situation said some bidders are still in the process of lining up funding for their offers, while others have provided Fortress with proof of financing.\nThe investment firm kicked off its auction of the budget retailer at the start of this month. Chief executive Andy Atkinson told staff that Fortress is considering offers for both for the entirety of the business and just parts of the group.\nIn a memo to staff, he said: “Like many retailers, we have faced significant pressures this year – rising costs, tighter household budgets and, recently, significant changes to the discount retail trading landscape.”\nPoundstretcher, which employs about 3,000 people across more than 300 stores, has been in turnaround mode since being bought by Fortress in 2024.\nIn June, courts approved a restructuring plan which secured steep rent cuts and wrote off about £8.9m in intercompany debt. Fortress had provided about £20.4m in funding to the discounter, according to the judgment. Fortress has ruled out providing any more funding to Poundstretcher as part of its takeover, it is understood.\nPoundland shakes high street\nThe investment firm had initially weighed a bid for Poundland but moved to offload Poundstretcher after the former’s troubled sale process sent shockwaves through the British high street, Bloomberg first reported.\nThe sale of Poundstretcher will test whether investors are still willing to put their money behind UK retailers, as they battle with rising costs, spiralling business rates bills and fragile consumer confidence.\nPoundland eventually found a buyer in Blackburn-based shopping centre tycoon Salim Patel, though he told staff that it is “difficult to imagine a future over the next decade for retailers in this domain” without an influx of demand from shoppers.\nThe discounter’s collapse into administration put pressure on its suppliers, who said they will seek more demanding terms from value retailers going forwards in a bid to protect their balance sheets.\nPoundstretcher, Fortress and Xyra Group declined to comment.",
+      "cluster_id": null,
+      "cluster_size": 1
+    },
+    {
+      "source_id": "independent",
+      "source_name": "The Independent",
+      "source_cat": "general",
+      "paywall": false,
+      "title": "Boxing Day sales 2026 date tracker: When every retailer launches their sale - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdW15Snp3NTNNaWtiWHc0Ym9oQ3BLaFBnNjJEakExRTVndm40SURMUG9hemxYSUx1dU1jRjNqSk8zejhZVWdURWlNaG1OVVFkcGNqWnBMT0d6V2Vtbi1LV3BOQ1g1R0xQcDV2a3RsZXFUSEhLVm5mRzlhdWxITDI4Y3M5RnJXUmlrMFRUcjZ3b29ydFZtUEJsN2RhdGl3SGlhMmlsZjZsN3FQeHFncllfVQ?oc=5",
+      "summary": "Boxing Day sales 2026 date tracker: When every retailer launches their sale &nbsp;&nbsp; The Independent",
+      "datetime": "2026-12-24T11:27:00",
+      "match_reason": "keyword:retailer",
+      "stream": "news",
+      "story_type": null,
+      "is_noise": false,
+      "retail_sector": null,
+      "tech_signal": false,
+      "body": null,
       "cluster_id": null,
       "cluster_size": 1
     },
