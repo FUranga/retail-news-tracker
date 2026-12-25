@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:12:35",
+  "generated_at": "2026-12-25T14:21:44",
   "items": [
     {
       "source_id": "independent",
@@ -3872,6 +3872,25 @@
       "story_type": null,
       "is_noise": false,
       "retail_sector": "property",
+      "tech_signal": false,
+      "body": null,
+      "cluster_id": null,
+      "cluster_size": 1
+    },
+    {
+      "source_id": "retail_sector",
+      "source_name": "Retail Sector",
+      "source_cat": "trade",
+      "paywall": false,
+      "title": "Burberry company profile - Retail Sector",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WREh3QVdwTTJWeFFDNXZvaF9LQ09IcHJrSF8zYl9LWHphSEJQRWpUSlViNjlrZlZsSmFHbTQxRjg5OGdqVWxWM2RoUEg3dWpCRkVwM2pFRmRHcXRRS3NnT28ya2kyZw?oc=5",
+      "summary": "Burberry company profile &nbsp;&nbsp; Retail Sector",
+      "datetime": "2026-12-20T11:49:28",
+      "match_reason": "retailer:burberry",
+      "stream": "news",
+      "story_type": null,
+      "is_noise": false,
+      "retail_sector": "luxury",
       "tech_signal": false,
       "body": null,
       "cluster_id": null,
